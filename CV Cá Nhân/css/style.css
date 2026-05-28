@@ -1,0 +1,386 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito Sans', sans-serif;
+    background: #ffffff;
+    color: #1f1f1f;
+    line-height: 1.6;
+}
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+
+.cv-container {
+    display: grid;
+    grid-template-columns: 33% 67%;
+    min-height: 100vh;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+    background: #274472;
+    color: #ffffff;
+    padding: 40px 32px;
+    position: relative;
+}
+
+/* Avatar */
+
+.avatar-wrapper {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 6px solid #ffffff;
+    margin: -10px auto 40px;
+    position: relative;
+    z-index: 2;
+}
+
+.avatar-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Sidebar Section */
+
+.sidebar-section {
+    margin-bottom: 55px;
+}
+
+.sidebar-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+
+    border: 3px solid rgba(255, 255, 255, 0.9);
+    border-radius: 999px;
+
+    padding: 10px 26px;
+    margin-bottom: 28px;
+}
+
+.sidebar-title i {
+    font-size: 24px;
+}
+
+.sidebar-title span {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* Contact */
+
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    font-size: 18px;
+}
+
+.contact-item i {
+    width: 20px;
+    font-size: 20px;
+}
+
+.contact-item a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Education */
+
+.education-content h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.education-content p {
+    font-size: 18px;
+}
+
+.edu-spacing {
+    margin-top: 22px;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.main-content {
+    background: #ffffff;
+    padding: 0 48px 50px;
+}
+
+/* Hero */
+
+.hero {
+    background: #274472;
+    border-bottom-left-radius: 28px;
+    border-bottom-right-radius: 28px;
+
+    padding: 42px 40px 34px;
+    margin-bottom: 38px;
+
+    color: #ffffff;
+}
+
+.hero h1 {
+    font-size: 58px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.hero h2 {
+    font-size: 30px;
+    font-weight: 400;
+    margin-top: 8px;
+}
+
+/* Sections */
+
+.content-section {
+    margin-bottom: 40px;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.icon-circle {
+    width: 62px;
+    height: 62px;
+
+    border: 3px solid #274472;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #274472;
+    background: #ffffff;
+
+    flex-shrink: 0;
+}
+
+.icon-circle i {
+    font-size: 24px;
+}
+
+.section-title h3 {
+    flex: 1;
+
+    border: 3px solid #274472;
+    border-radius: 999px;
+
+    padding: 10px 24px;
+    margin-left: 12px;
+
+    color: #274472;
+
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* Description */
+
+.description {
+    font-size: 20px;
+    color: #333333;
+    line-height: 1.8;
+    padding-left: 75px;
+}
+
+/* Skills */
+
+.skill-group {
+    padding-left: 75px;
+    margin-bottom: 20px;
+}
+
+.skill-group h4,
+.experience-box h4 {
+    font-size: 24px;
+    color: #274472;
+    margin-bottom: 12px;
+    font-weight: 800;
+}
+
+/* Experience */
+
+.experience-box {
+    padding-left: 75px;
+}
+
+.experience-box span {
+    display: inline-block;
+    margin-bottom: 14px;
+
+    font-size: 20px;
+    font-weight: 700;
+    color: #274472;
+}
+
+/* =========================
+   CUSTOM BULLET LIST
+========================= */
+
+.custom-list {
+    list-style: none;
+}
+
+.custom-list li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 12px;
+
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+.custom-list li::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+
+    position: absolute;
+    left: 0;
+    top: 14px;
+}
+
+/* Blue bullets */
+
+.blue-list li::before {
+    background: #274472;
+}
+
+/* White bullets */
+
+.white-list li::before {
+    background: #ffffff;
+}
+
+/* Projects */
+
+.project-list {
+    padding-left: 75px;
+}
+
+.project-list a {
+    color: #274472;
+    word-break: break-word;
+}
+
+/* Languages */
+
+.language-list {
+    margin-top: 10px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 992px) {
+
+    .cv-container {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        padding: 40px 24px;
+    }
+
+    .main-content {
+        padding: 30px 24px 50px;
+    }
+
+    .hero {
+        border-radius: 24px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .section-title h3 {
+        font-size: 22px;
+    }
+
+    .description,
+    .skill-group,
+    .experience-box,
+    .project-list {
+        padding-left: 0;
+    }
+
+    .avatar-wrapper {
+        width: 220px;
+        height: 220px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .sidebar-title span,
+    .section-title h3 {
+        font-size: 18px;
+    }
+
+    .custom-list li,
+    .description,
+    .contact-item,
+    .education-content p {
+        font-size: 16px;
+    }
+
+    .education-content h3,
+    .skill-group h4,
+    .experience-box h4 {
+        font-size: 18px;
+    }
+
+    .icon-circle {
+        width: 52px;
+        height: 52px;
+    }
+}
